@@ -1,5 +1,5 @@
 package Model;
-
+import Exception.QuantidadeInvalidaException;
 import java.util.Scanner;
 
 public class Acessorio extends Peca implements Item {
@@ -17,6 +17,7 @@ public class Acessorio extends Peca implements Item {
     if (getQuantidade() >= quantidadeVenda) {
       int venda = getQuantidade() - quantidadeVenda;
       setQuantidade(venda);
+      System.out.println("Venda bem sucedida!!!");
     }else {
       throw new QuantidadeInvalidaException("Quantidade insuficiente!! ");
     }

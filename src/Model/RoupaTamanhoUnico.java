@@ -13,6 +13,7 @@ public class RoupaTamanhoUnico extends Peca implements Item {
     if (getQuantidade() >= 1) {
       int venda = getQuantidade() - 1;
       setQuantidade(venda);
+      System.out.println("Venda bem sucedida!!!");
     } else {
       throw new QuantidadeInvalidaException("Quantidade insuficiente!! ");
     }

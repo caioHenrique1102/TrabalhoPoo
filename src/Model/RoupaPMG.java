@@ -76,10 +76,13 @@ public class RoupaPMG implements Item {
 
     if (tamanhoPeca.equalsIgnoreCase("P")) {
       this.quantidadeP = this.quantidadeP - 1;
+      System.out.println("Venda bem sucedida!!!");
     } else if (tamanhoPeca.equalsIgnoreCase("M")) {
       this.quantidadeM = this.quantidadeM - 1;
+      System.out.println("Venda bem sucedida!!!");
     } else if (tamanhoPeca.equalsIgnoreCase("G")) {
       this.quantidadeG = this.quantidadeG - 1;
+      System.out.println("Venda bem sucedida!!!");
     }else{
       throw new TamanhoPecaInvalidoException("Tamanho de peça inválido");
     }
